@@ -13,7 +13,7 @@
 * **Docente Titular de la Cátedra:** **Ing. Víctor Hugo Vásquez Herrera**
 * **Tipo de Evaluación:** Proyecto Integrador en Clase (Cierre de Curso — Unidad 6)
 
-### 👥 Auditoría y Autoría de los Alumnos (Bajo la Cátedra del Ing. Víctor Hugo Vásquez Herrera)
+### 👥 Auditoría y Práctica de los Alumnos (Bajo la Cátedra del Ing. Víctor Hugo Vásquez Herrera)
 
 Este repositorio y su implementación en Java fueron desarrollados, probados y auditados colaborativamente por los estudiantes:
 
@@ -39,6 +39,24 @@ Aplicar los fundamentos de **Tablas Hash** y **Exploración Lineal (*Linear Prob
 
 ---
 
+---
+## 🚀 Instrucciones de Compilación y Ejecución
+
+**Requisitos previos**
+
+Tener instalado el Java Development Kit (JDK 8 o superior).
+
+**Pasos desde la Terminal**
+Clonar o descargar los archivos del repositorio en una misma carpeta.
+
+**Compilar el archivo fuente:**
+```
+
+[(https://github.com/AngieeBotello07/ESTRUCTURA-DE-DATOS/tree/main/B%C3%9ASQUEDA%20POR%20FUNCIONES%20HASH)](https://github.com/AngieeBotello07/ESTRUCTURA-DE-DATOS/tree/main/PROYECTO%20FINAL)
+Ejecutar el programa:
+java BusquedaHashPractica
+
+---
 ## ⚙️ Bloques Implementados (`// TODO`)
 
 ### 1. En `TablaHash.java`
